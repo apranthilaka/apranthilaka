@@ -25,7 +25,7 @@
 		{
 			projectName: 'StackStore - Casestudy & Concepts',
 			figmaLink:
-				'https://www.figma.com/proto/OiECY5HRCcUmrRlP5ZVQXa/Desktop-Designs?node-id=2004-826&viewport=-2124%2C252%2C0.15&t=fsHvNtdhL4gF0ZKc-8&scaling=contain&content-scaling=responsive&starting-point-node-id=1910%3A430&page-id=1834%3A4620&hide-ui=1',
+				'https://www.figma.com/proto/Z1GQBa5WjvRMWcOXVUIdq4/Twitter---Neutral?node-id=86-1977&viewport=-2531%2C395%2C0.32&t=IkUdLmMYizQOL8on-8&scaling=contain&content-scaling=responsive&starting-point-node-id=86%3A2006&page-id=86%3A1706&hide-ui=1',
 
 			isProjectComplete: true
 		},
@@ -80,8 +80,7 @@
 			<!-- Intro  -->
 
 			<!-- projects  -->
-			<div class=" flex w-full flex-col items-start justify-start">
-				<!-- <p class=" mb-2 text-sm dark:text-zinc-600">Latest Projects</p> -->
+			<!-- <div class=" flex w-full flex-col items-start justify-start">
 				{#each quickWins as win (win.projectName)}
 					<div
 						class="flex h-10 w-full flex-row items-center justify-between border-b border-slate-300 dark:border-b-zinc-900 dark:text-zinc-400"
@@ -98,7 +97,7 @@
 						</div>
 						<div class="flex flex-row items-center gap-1">
 							<a
-								class="text-sm underline hover:font-medium hover:text-neutral-950 dark:text-orange-500"
+								class="text-sm underline hover:font-medium hover:text-neutral-950 dark:text-orange-500 dark:hover:text-orange-500"
 								target="_blank"
 								href={win.figmaLink}
 							>
@@ -107,12 +106,12 @@
 						</div>
 					</div>
 				{/each}
-			</div>
+			</div> -->
 			<!-- projects  -->
 
 			<!-- main links  -->
 			<div
-				class="mt-10 grid h-auto w-full grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-2 md:grid-cols-[repeat(auto-fit,minmax(100px,1fr))]"
+				class=" grid h-auto w-full grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-2 md:grid-cols-[repeat(auto-fit,minmax(150px,1fr))]"
 			>
 				<a
 					href="https://dribbble.com/aravinda"
@@ -120,16 +119,17 @@
 					rel="noopener noreferrer"
 					class="flex h-fit w-full items-center justify-center border border-neutral-300 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
 				>
-					Quick Wins
+					Dribbble
 				</a>
 				<a
-					href="https://components.apranthilaka.workers.dev/"
+					href="https://x.com/apranthilaka"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="flex h-fit w-full items-center justify-center border border-neutral-300 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
 				>
-					DevLab
+					Twitter/X
 				</a>
+
 				<a
 					href="https://www.linkedin.com/in/aravindaprabath/"
 					target="_blank"
@@ -140,6 +140,23 @@
 				</a>
 
 				<a
+					href="https://wa.me/94777499801"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="flex h-fit w-full items-center justify-center border border-neutral-200 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
+				>
+					Whatsapp
+				</a>
+
+				<a
+					href="https://t.me/apranthilaka"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="flex h-fit w-full items-center justify-center border border-neutral-200 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
+				>
+					Telegram
+				</a>
+				<a
 					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
 					target="_blank"
 					rel="noopener noreferrer"
@@ -149,6 +166,15 @@
 				</a>
 
 				<!-- <a
+					href="https://components.apranthilaka.workers.dev/"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="flex h-fit w-full items-center justify-center border border-neutral-300 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
+				>
+					DevLab
+				</a> -->
+
+				<!-- <a
           href="https://github.com/apranthilaka"
           target="_blank"
           rel="noopener noreferrer"
@@ -156,24 +182,6 @@
         >
           Github
         </a> -->
-
-				<!-- <a
-					href="https://wa.me/94777499801"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex h-fit w-full items-center justify-center rounded-sm border border-neutral-300 px-3 py-2 hover:text-neutral-900 dark:border-zinc-900 dark:text-zinc-400 hover:dark:text-zinc-200"
-				>
-					Whatsapp
-				</a> -->
-				<!--
-				<a
-					href="https://t.me/apranthilaka"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex h-fit w-full items-center justify-center rounded-sm border border-neutral-300 px-3 py-2 hover:text-neutral-900 dark:border-zinc-900 dark:text-zinc-400 hover:dark:text-zinc-200"
-				>
-					Telegram
-				</a> -->
 			</div>
 			<!-- main links   -->
 		</div>
