@@ -121,14 +121,14 @@
 				>
 					Dribbble
 				</a>
-				<a
+				<!-- <a
 					href="https://x.com/apranthilaka"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="flex h-fit w-full items-center justify-center border border-neutral-300 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
 				>
 					Twitter/X
-				</a>
+				</a> -->
 
 				<a
 					href="https://www.linkedin.com/in/aravindaprabath/"
@@ -139,23 +139,23 @@
 					LinkedIn
 				</a>
 
-				<a
+				<!-- <a
 					href="https://wa.me/94777499801"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="flex h-fit w-full items-center justify-center border border-neutral-200 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
 				>
 					Whatsapp
-				</a>
+				</a> -->
 
-				<a
+				<!-- <a
 					href="https://t.me/apranthilaka"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="flex h-fit w-full items-center justify-center border border-neutral-200 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
 				>
 					Telegram
-				</a>
+				</a> -->
 				<a
 					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
 					target="_blank"
