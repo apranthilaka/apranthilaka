@@ -14,7 +14,9 @@
 		class="flex h-14 w-full shrink-0 flex-row items-center justify-between border-b border-b-neutral-200 bg-slate-100 px-4 text-sm dark:border-b-zinc-900 dark:bg-zinc-950 dark:text-neutral-500"
 	>
 		<div>
-			<a class=" font-normal text-neutral-700 dark:text-zinc-200" href="./"> @apranthilaka </a>
+			<a class=" text-lg font-semibold text-slate-950 dark:text-zinc-200" href="./">
+				@apranthilaka
+			</a>
 		</div>
 		<Toggler />
 	</header>
@@ -23,11 +25,11 @@
 		{@render children()}
 	</main>
 	<footer
-		class=" flex flex-col items-center justify-center pb-7 text-sm text-slate-900 dark:text-zinc-500"
+		class=" flex flex-col items-center justify-center pb-15 text-slate-900 dark:text-zinc-500"
 	>
 		<div>
 			<a
-				class="text-sm hover:font-medium hover:text-neutral-950 dark:text-orange-500"
+				class=" text-neutral-800 hover:font-medium hover:text-neutral-950 dark:text-orange-500 dark:hover:text-orange-500"
 				href="https://x.com/apranthilaka"
 			>
 				Twitter/X
