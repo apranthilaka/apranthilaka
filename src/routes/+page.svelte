@@ -47,14 +47,6 @@
 				>
 					Dribbble
 				</a>
-				<!-- <a
-					href="https://x.com/apranthilaka"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex h-fit w-full items-center justify-center border border-neutral-300 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
-				>
-					Twitter/X
-				</a> -->
 
 				<a
 					href="https://www.linkedin.com/in/aravindaprabath/"
@@ -65,23 +57,6 @@
 					LinkedIn
 				</a>
 
-				<!-- <a
-					href="https://wa.me/94777499801"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex h-fit w-full items-center justify-center border border-neutral-200 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
-				>
-					Whatsapp
-				</a> -->
-
-				<!-- <a
-					href="https://t.me/apranthilaka"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex h-fit w-full items-center justify-center border border-neutral-200 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
-				>
-					Telegram
-				</a> -->
 				<a
 					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
 					target="_blank"
@@ -90,46 +65,21 @@
 				>
 					Get in contact
 				</a>
-
-				<!-- <a
-					href="https://components.apranthilaka.workers.dev/"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex h-fit w-full items-center justify-center border border-neutral-300 px-3 py-2 text-sm hover:text-neutral-900 dark:border-zinc-800 dark:text-zinc-400 hover:dark:text-zinc-200"
-				>
-					DevLab
-				</a> -->
-
-				<!-- <a
-          href="https://github.com/apranthilaka"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="border border-white/30 rounded-sm hover:bg-black/10 hover:text-neutral-50 flex justify-center items-center h-fit px-3 py-2 w-full"
-        >
-          Github
-        </a> -->
 			</div>
 			<!-- main links   -->
 
-			<div
+			<a
+				target="_blank"
+				href="https://casestudies.apranthilaka.workers.dev/"
 				class=" mt-3 flex h-fit min-h-[36px] w-full items-center justify-center rounded-md border border-neutral-400 px-3 text-sm hover:border-neutral-600 hover:font-semibold dark:border-neutral-600 dark:hover:border-neutral-400 hover:dark:text-zinc-200"
 			>
-				<a target="_blank" href="https://casestudies.apranthilaka.workers.dev/">
-					2027 Case Studies [Work In Progress]
-				</a>
-			</div>
+				2027 Case Studies [Work In Progress]
+			</a>
 		</div>
 	{/if}
 </div>
 
 <style>
-	/* .disableFigmaLink {
-		cursor: not-allowed;
-	}
-	.disableDevLink {
-		cursor: not-allowed;
-	} */
-
 	.hide-scrollbar {
 		scrollbar-width: none; /* Firefox */
 		-ms-overflow-style: none; /* old Edge/IE */
